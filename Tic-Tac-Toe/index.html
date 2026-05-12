@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <title>Tic-Tac-Toe</title>
+</head>
+<body>
+
+  <h1 class="title">Tic Tac Toe</h1>
+
+  <div class="score-board">
+
+  <div class="score x-score">
+    X Score: <span id="xScore">0</span>
+  </div>
+
+  <div class="score o-score">
+    O Score: <span id="oScore">0</span>
+  </div>
+
+</div>
+
+<button id="themeToggle">🌙 Dark Mode</button>
+
+<button id="resetScore">Reset Score</button>
+
+  <div class="game-container">
+
+    <div class="player-card player-x">
+      <h2>Player X</h2>
+      <input type="text" id="playerX" placeholder="Enter Name" value="Player 1">
+    </div>
+
+    <div class="board" id="board">
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+      <div class="cell" data-cell></div>
+    </div>
+
+    <div class="player-card player-o">
+      <h2>Player O</h2>
+      <input type="text" id="playerO" placeholder="Enter Name" value="Player 2">
+    </div>
+
+  </div>
+
+  <div class="winning-message" id="winningMessage">
+    <div data-winning-message-text></div>
+    <button id="restartButton">Restart</button>
+  </div>
+
+</body>
+</body>
+</html>
