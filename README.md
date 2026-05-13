@@ -26,13 +26,8 @@ This project includes modern UI design, dark mode, score tracking, and local sto
 
 ---
 
-## 📸 Screenshots
-
-### Gameplay
-![Gameplay](screenshot1.png)
-
-### Dark Mode
-![Dark Mode](screenshot2.png)
+## Live Demo Link
+https://vijaya-nila.github.io/Tic-Toc-Toe/
 
 ---
 
